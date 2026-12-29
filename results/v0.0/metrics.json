@@ -1,0 +1,14 @@
+{
+  "mode": "practice",
+  "base_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "before": 2.7585883140563965,
+  "after": 2.66501784324646,
+  "train_rows": 4,
+  "dev_rows": 1,
+  "method": "lora_bf16",
+  "batch_size": 4,
+  "accumulation": 1,
+  "max_length": 1024,
+  "updates": 1,
+  "peak_allocated_gib": 8.27
+}

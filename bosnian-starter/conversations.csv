@@ -1,0 +1,17 @@
+﻿id,split,group,topic,prompt,reply,followup,reply2,origin,source,rights,review,reviewer
+bs001,train,plans,casual,Kako da javim raji da kasnim desetak minuta?,"Raja, kasnim desetak minuta. Počnite bez mene, stižem ubrzo!",A ako pišem samo jednoj osobi?,"Kasnim desetak minuta, nemoj me čekati vani.",ai_generated,starter_v1,pending,draft,
+bs002,train,favor,idiom,Šta znači kad mi neko kaže „svaka ti je na mjestu“?,Znači da se slaže s onim što govoriš. Kao da ti kaže da si sve dobro rekao ili rekla.,,,ai_generated,starter_v1,pending,draft,
+bs003,train,request,formal,Napiši mi kratak mejl da pitam mogu li naknadno poslati potvrdu.,"Poštovani,
+
+mogu li potvrdu dostaviti naknadno? Ako mogu, molim Vas da mi javite do kojeg roka.
+
+Srdačan pozdrav",,,ai_generated,starter_v1,pending,draft,
+bs004,train,typing,no_diacritics,mozes li mi vratit kvacice u ovu recenicu: ici cemo pjeske do carsije,Ići ćemo pješke do čaršije.,,,ai_generated,starter_v1,pending,draft,
+bs005,train,coffee,culture,"Kad neko kaže „hajmo na kafu“, moram li baš naručiti kafu?",Ma ne moraš. To je često samo poziv na druženje. Uzmi šta ti se pije.,,,ai_generated,starter_v1,pending,draft,
+bs006,train,leftovers,everyday,Imam malo starog hljeba i dva jajeta. Šta bih mogla za doručak?,"Možeš napraviti prženice. Umuti jaja s malo soli, umoči kriške hljeba i isprži ih s obje strane na malo ulja.",,,ai_generated,starter_v1,pending,draft,
+bs007,train,office,clarification,Radi li općina sutra?,Koja općina i koji šalter te zanimaju? Radno vrijeme može zavisiti od službe.,Treba mi izvod iz matične knjige rođenih.,Onda te zanima matični ured. U kojoj općini želiš preuzeti izvod?,ai_generated,starter_v1,pending,draft,
+bs008,train,future,grammar,Kako se piše: doćiću ili doći ću?,"Piše se „doći ću“, odvojeno. Isto vrijedi za „reći ću“ i „naći ću“.",,,ai_generated,starter_v1,pending,draft,
+bs009,train,sarcasm,humor,Prosula sam kafu po sebi čim sam obukla bijelu košulju. Baš mi je divno počeo dan.,"Uh, i to baš po bijeloj košulji! Imaš li vremena da se presvučeš?",,,ai_generated,starter_v1,pending,draft,
+bs010,train,decline,casual,"Kako da odbijem poziv na rođendan, a da ne zvučim hladno?","Baš ti hvala na pozivu! Žao mi je što ne mogu doći. Lijepo se provedite, pa se vidimo drugi dan da proslavimo.",,,ai_generated,starter_v1,pending,draft,
+bs011,dev,errand,idiom,Rekao mi je da će to uraditi usput. Šta je time mislio?,"Vjerovatno će to obaviti dok ide negdje drugo ili dok već nešto radi. Recimo, može svratiti u apoteku na putu kući.",,,ai_generated,starter_v1,pending,draft,
+bs012,dev,polite,formal,Kako da pristojnije napišem „Pošalji mi račun danas“?,"Možete li mi, molim Vas, poslati račun u toku dana?",,,ai_generated,starter_v1,pending,draft,

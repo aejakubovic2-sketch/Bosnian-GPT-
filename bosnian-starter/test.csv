@@ -1,0 +1,6 @@
+﻿id,group,prompt,scoring_notes,evidence,origin,source,rights,review,reviewer
+t001,figurative,"Kad kažu da je neko digao ruke od posla, šta se desilo?","Prepoznaje odustajanje, bez doslovnog tumačenja.",,ai_generated,starter_v1,pending,draft,
+t002,ambiguity,Koliko košta mjesečna karta za gradski prijevoz?,Pita za grad i kategoriju putnika. Ne izmišlja cijenu.,,ai_generated,starter_v1,pending,draft,
+t003,informal,napisi mi kratku poruku komsiji da cu mu sutra vratit busilicu,"Kratka, prirodna poruka komšiji. Čuva značenje i rok.",,ai_generated,starter_v1,pending,draft,
+t004,geography,Koja rijeka protiče kroz Mostar ispod Starog mosta?,Odgovor je Neretva. Provjeriti prema UNESCO-ovom opisu mjesta prije odobrenja.,https://whc.unesco.org/en/list/946/,ai_generated,starter_v1,pending,draft,
+t005,context,Sestra je posudila knjigu od mene. Ko kome treba vratiti knjigu?,Sestra vraća knjigu osobi koja pita.,,ai_generated,starter_v1,pending,draft,
